@@ -26,3 +26,5 @@ A container is an isolated, lightweight runtime environment created from an imag
 
 ##Bonus
 Added .dockerignore to exclude README.md and .git from the build context (build context size: 23.55kB).
+
+Verified on WSL Ubuntu with Alpine base image.
